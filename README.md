@@ -10,6 +10,14 @@
 
 A one-page A4 resume for frontend engineers, UI engineers and design systems engineers. A very large name and a links row for portfolio, GitHub and LinkedIn open the page, followed by a short profile, a two-column Selected work section with a tech line for each project, experience, skills grouped by kind, education and talks. Clean single column with a deep moss accent and small lime markers, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for frontend engineers, UI engineers and design systems engineers.
+
+## Keywords
+
+Tessera resume template, Tessera resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
